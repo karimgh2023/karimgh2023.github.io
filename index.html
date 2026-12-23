@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karim Ghammam, élève-ingénieur en Data Science et IA</title>
+<meta name="description" content="Portfolio de Karim Ghammam, élève-ingénieur en Data Science et IA à Sousse. Recherche un stage d'été en data ou IA, juillet-août 2027.">
+<meta property="og:title" content="Karim Ghammam, élève-ingénieur en Data Science et IA">
+<meta property="og:description" content="Portfolio de Karim Ghammam, élève-ingénieur en Data Science et IA à Sousse. Recherche un stage d'été en data ou IA, juillet-août 2027.">
+<meta property="og:url" content="https://karimgh2023.github.io/">
+<link rel="canonical" href="https://karimgh2023.github.io/">
+<link rel="alternate" hreflang="fr" href="https://karimgh2023.github.io/">
+<link rel="alternate" hreflang="en" href="https://karimgh2023.github.io/en/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23d9cbe3' d='M0 32V22L16 16l16 4v12z'/%3E%3Cpath fill='%23a3195b' d='M0 22V10L16 2l16 8v10l-16-4z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+  <strong>Karim Ghammam</strong>
+  <nav>
+    <a href="#projects">Projets</a>
+    <a href="#background">Parcours</a>
+    <a href="#contact">Contact</a>
+    <a href="en/" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <p class="who"><b>Je suis élève-ingénieur en Data Science et IA</b> à l’École Polytechnique de Sousse, en Tunisie. Je cherche un <b>stage d’été en data ou IA</b>, en juillet et août 2027.</p>
+    <h1 class="claim" aria-live="polite">Sur un dinar d’oignons, 440 millimes restent chez le détaillant.</h1>
+    <p class="note">C’est l’un des résultats de mon entrepôt de données sur les prix du marché de Sidi Bouzid. Un dinar vaut 1 000 millimes. Cette marge brute comprend le transport, les pertes et les autres frais.</p>
+    <div class="pick" role="group" aria-label="Choisir un produit">
+      <button type="button" data-key="onion" aria-pressed="true">Oignons</button><button type="button" data-key="potato" aria-pressed="false">Pommes de terre</button><button type="button" data-key="chili" aria-pressed="false">Piments piquants</button><button type="button" data-key="apple" aria-pressed="false">Pommes</button>
+    </div>
+    <p class="key"><span class="k-gap">Marge du détaillant</span><span class="k-gross">Prix de gros</span></p>
+    <div class="chart"><svg role="img" aria-label="Prix de gros et de détail au marché de Sidi Bouzid, de mai 2020 à octobre 2022. L’écart entre les deux est la marge du détaillant."></svg></div>
+    <p class="read"></p>
+  </section>
+
+  <section class="work" id="projects" aria-label="Projets">
+    <article class="project">
+      <div>
+        <h2>Pourquoi les prix alimentaires <span class='nb'>changent-ils</span> en Tunisie ?</h2>
+        <p>Un entrepôt de données PostgreSQL qui réunit les prix du marché, la météo, le calendrier religieux et l’indice national des prix.</p>
+        <ul><li>Un panier type a coûté 24 % de plus en 2022 qu’en 2020, de mai à octobre.</li><li>Le Ramadan augmente peu les prix : environ 1 % pour l’alimentation, 3 % pour les fruits.</li><li>Le pipeline corrige les fautes de frappe, garde une trace de chaque correction et n’ajoute que les nouvelles lignes.</li></ul>
+        <p class="tools">PostgreSQL, Python, pandas, pygramETL, Power BI, Docker</p>
+        <p><a href="https://github.com/karimgh2023/dwh-couffin">Voir l’entrepôt de données sur GitHub</a></p>
+      </div>
+      <figure><img src="assets/couffin-powerbi.webp" width="1456" height="815" alt="Rapport Power BI : coût du panier, prix de gros et de détail, marge par produit." loading="lazy"><figcaption>Rapport Power BI interactif, avec filtres par année, catégorie et produit.</figcaption></figure>
+    </article>
+    <article class="project">
+      <div>
+        <h2>Estimer le CO2 d’une voiture avant de la tester</h2>
+        <p>Un modèle de machine learning entraîné sur environ 11 400 voitures. Il prédit les émissions à partir du moteur, de la catégorie, de la transmission et du carburant.</p>
+        <ul><li>Erreur moyenne de 11 g/km sur les modèles 2026, jamais vus pendant l’entraînement.</li><li>Une estimation naïve se trompe de 54 g/km sur les mêmes voitures.</li><li>Le Random Forest divise par deux l’erreur du modèle linéaire.</li></ul>
+        <p class="tools">Python, scikit-learn, Streamlit</p>
+        <p><a href="https://github.com/karimgh2023/co2-emissions-prediction">Voir le modèle sur GitHub</a></p>
+      </div>
+      <figure class="square"><img src="assets/co2-prediction.webp" width="720" height="720" alt="Nuage de points : CO2 prédit et CO2 réel pour les voitures de 2026." loading="lazy"><figcaption>Chaque point est une voiture de 2026. Plus il est proche de la diagonale, plus la prédiction est juste.</figcaption></figure>
+    </article>
+    <article class="project">
+      <div>
+        <h2>Mesurer le CO2 du transport des employés</h2>
+        <p>Pendant mon stage chez GILE en 2026, j’ai développé un tableau de bord qui calcule ces émissions et les compare par circuit, par agence et par équipe.</p>
+        <p class="tools">Spring Boot, Angular, SQL Server, Docker</p>
+        <p><a href="https://github.com/karimgh2023/CO2-dashboard-backend---Spring-Boot">Code de l’API</a><br><a href="https://github.com/karimgh2023/O2-Emissions-Analytics-Dashboard-Front">Code de l’interface</a></p>
+      </div>
+      <div class="formula"><span>CO2 = distance</span><span>× coefficient de l’équipe</span><span>× bus × facteur d’émission</span><small>Le coefficient tient compte du trafic : un trajet de nuit compte pour 1, un trajet du soir pour 1,125. Les responsables peuvent modifier ces valeurs.</small></div>
+    </article>
+  </section>
+
+  <section class="rest" id="background">
+    <div>
+      <h2>Parcours</h2>
+      <dl><dt>Diplôme d’ingénieur, prévu en 2028</dt><dd>École Polytechnique de Sousse, 4e année, Data Science et IA.</dd><dt>Stage chez GILE, 2026</dt><dd>Tableau de bord des émissions de CO2 du transport des employés.</dd><dt>Stage de fin d’études chez LEONI</dt><dd>Application de rapports de validation technique.</dd><dt>PMI Project Management Ready, 2026</dt><dd>Certification en gestion de projet.</dd><dt>Langues</dt><dd>Français C1, anglais B2.</dd></dl>
+    </div>
+    <div>
+      <h2>Autres projets</h2>
+      <dl><dt><a href="https://github.com/karimgh2023/PFE_Project_Backend-master">API de rapports de validation, LEONI</a></dt><dd>Stage de fin d’études. Rapports techniques sur les équipements industriels, avec rôles et connexion sécurisée. Spring Boot, MySQL.</dd><dt><a href="https://github.com/karimgh2023/Key-Value-Database-Engine">Base de données clé-valeur</a></dt><dd>Écrite de zéro en C : table de hachage, redimensionnement automatique, sauvegarde sur disque.</dd><dt><a href="https://github.com/karimgh2023/job-portal">PolyJob</a></dt><dd>Portail d’offres d’emploi. Symfony 7, Twig, Bootstrap.</dd><dt><a href="https://github.com/karimgh2023/MiniMarket">MiniMarket</a></dt><dd>Site de petites annonces avec recherche, filtres et tests automatisés. Django.</dd></dl>
+    </div>
+  </section>
+</main>
+<footer class="contact" id="contact">
+  <h2>Un stage en data ou IA pour l’été 2027 ? Écrivez-moi.</h2>
+  <p><a href="mailto:karimghammam9@gmail.com">karimghammam9@gmail.com</a> <a href="https://www.linkedin.com/in/ghammam-med-karim/">LinkedIn</a> <a href="https://github.com/karimgh2023">GitHub</a></p>
+</footer>
+<script type="application/json" id="chart-text">{"hint": "Prix mensuels moyens, de mai 2020 à octobre 2022. Survolez ou touchez le graphique pour lire les prix.", "reading": "{month} : {r} DT le kilo au détail, {w} DT en gros.", "claim": {"onion": "Sur un dinar d’oignons, 440 millimes restent chez le détaillant.", "potato": "Sur un dinar de pommes de terre, 310 millimes restent chez le détaillant.", "chili": "Sur un dinar de piments piquants, 330 millimes restent chez le détaillant.", "apple": "Sur un dinar de pommes, 300 millimes restent chez le détaillant."}}</script>
+<script src="assets/chart.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+@font-face{font-family:"Familjen Grotesk";src:url(familjen-grotesk.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--paper:#f3eff7;--sheet:#fff;--ink:#2b1035;--soft:#5f4a69;--lilac:#d9cbe3;--accent:#a3195b;--edge:clamp(1.25rem,5vw,4.5rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.125rem/1.55 "Familjen Grotesk",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3,p,ul,dl,figure{margin:0}
+.skip{position:absolute;left:-99em}.skip:focus{left:1rem;top:1rem;background:var(--sheet);padding:.5rem 1rem;z-index:2}
+
+.top{display:flex;flex-wrap:wrap;gap:.5rem 2rem;align-items:baseline;padding:1.5rem var(--edge)}
+.top strong{font-size:1.25rem;margin-right:auto}
+.top nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
+.top a{padding:.25rem 0}
+
+.hero{padding:1rem 0 0}
+.who{padding:0 var(--edge);font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.4;font-weight:400;max-width:56rem}
+.who b{font-weight:700}
+.claim{padding:clamp(1.75rem,3vw,2.75rem) var(--edge) 0;font-size:clamp(2.3rem,5.6vw,5.5rem);line-height:1;letter-spacing:-.035em;font-weight:700;max-width:15em;text-wrap:balance;color:var(--accent)}
+.note{padding:1.25rem var(--edge) 0;max-width:58rem;color:var(--soft)}
+.pick{display:flex;flex-wrap:wrap;gap:.5rem;padding:1.5rem var(--edge) 0;border:0;margin:0}
+.pick button{font:inherit;color:inherit;background:none;border:1.5px solid var(--ink);border-radius:99px;padding:.35rem 1rem;cursor:pointer;min-height:44px}
+.pick button:hover{background:var(--lilac)}
+.pick button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding:1.25rem var(--edge) 0;font-size:1rem}
+.key span::before{content:"";display:inline-block;width:.9em;height:.9em;margin-right:.45em;vertical-align:-.08em;background:var(--accent)}
+.key .k-gross::before{background:var(--lilac)}
+.nb{white-space:nowrap}
+.chart{margin-top:0}
+.chart svg{display:block;width:100%;height:clamp(260px,42vh,440px);touch-action:pan-y}
+.gross{fill:var(--lilac)}.gap{fill:var(--accent)}
+.chart text{font-size:15px;fill:var(--ink)}
+.cursor{stroke:var(--ink);stroke-width:1.5}
+.read{padding:.75rem var(--edge) 0;color:var(--soft);min-height:2.6em;font-variant-numeric:tabular-nums}
+
+.work{background:var(--sheet);margin-top:clamp(3rem,7vw,6rem);padding:clamp(3.5rem,8vw,7rem) var(--edge)}
+.project{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.5rem,5vw,5rem);align-items:start}
+.project+.project{margin-top:clamp(4rem,9vw,8rem)}
+.project h2{font-size:clamp(1.75rem,3.2vw,2.75rem);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.project p{margin-top:1rem;max-width:36rem}
+.project ul{margin-top:1rem;padding-left:1.1em;max-width:36rem}.project li+li{margin-top:.4rem}
+.tools{color:var(--soft)}
+.project figure img{display:block;width:100%;height:auto;border:1px solid var(--lilac)}
+.project .square img{max-width:32rem}
+figcaption{margin-top:.6rem;font-size:1rem;color:var(--soft);max-width:36rem}
+.formula{background:var(--ink);color:#fff;padding:clamp(1.5rem,4vw,3rem);font-size:clamp(1.3rem,2.4vw,2rem);line-height:1.35;font-weight:600}
+.formula span{display:block}.formula span+span{padding-left:1.2em}
+.formula small{display:block;margin-top:1.5rem;font-size:1.0625rem;font-weight:400;line-height:1.5}
+
+.rest{padding:clamp(3.5rem,8vw,6rem) var(--edge);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem clamp(2rem,6vw,6rem)}
+.rest h2,.contact h2{font-size:1.75rem;line-height:1.15;letter-spacing:-.01em;margin-bottom:1.25rem}
+dt{font-weight:700}dd{margin:0 0 1.1rem;color:var(--soft);max-width:34rem}
+.contact{background:var(--ink);color:#fff;padding:clamp(3rem,7vw,5.5rem) var(--edge)}
+.contact h2{font-size:clamp(1.9rem,4vw,3.25rem);max-width:18em;text-wrap:balance}
+.contact p{display:flex;flex-wrap:wrap;gap:.75rem 2rem;font-size:1.25rem}
+.contact :focus-visible,.contact:focus-visible{outline-color:#fff}
+@media(max-width:800px){.project,.rest{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

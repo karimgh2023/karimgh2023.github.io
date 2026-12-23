@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karim Ghammam, Data Science and AI engineering student</title>
+<meta name="description" content="Portfolio of Karim Ghammam, Data Science and AI engineering student in Sousse, Tunisia. Looking for a data or AI internship, July-August 2027.">
+<meta property="og:title" content="Karim Ghammam, Data Science and AI engineering student">
+<meta property="og:description" content="Portfolio of Karim Ghammam, Data Science and AI engineering student in Sousse, Tunisia. Looking for a data or AI internship, July-August 2027.">
+<meta property="og:url" content="https://karimgh2023.github.io/en/">
+<link rel="canonical" href="https://karimgh2023.github.io/en/">
+<link rel="alternate" hreflang="fr" href="https://karimgh2023.github.io/">
+<link rel="alternate" hreflang="en" href="https://karimgh2023.github.io/en/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23d9cbe3' d='M0 32V22L16 16l16 4v12z'/%3E%3Cpath fill='%23a3195b' d='M0 22V10L16 2l16 8v10l-16-4z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <strong>Karim Ghammam</strong>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#background">Background</a>
+    <a href="#contact">Contact</a>
+    <a href="../" hreflang="fr" lang="fr">Français</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero">
+    <p class="who"><b>I’m an engineering student in Data Science and AI</b> at École Polytechnique de Sousse, Tunisia. I’m looking for a <b>summer internship in data or AI</b>, July and August 2027.</p>
+    <h1 class="claim" aria-live="polite">Of every dinar spent on onions, 440 millimes stay with the retailer.</h1>
+    <p class="note">This is one result from my data warehouse on prices at the Sidi Bouzid market in Tunisia. One dinar is 1,000 millimes. This gross margin includes transport, losses and other costs.</p>
+    <div class="pick" role="group" aria-label="Choose a product">
+      <button type="button" data-key="onion" aria-pressed="true">Onions</button><button type="button" data-key="potato" aria-pressed="false">Potatoes</button><button type="button" data-key="chili" aria-pressed="false">Hot peppers</button><button type="button" data-key="apple" aria-pressed="false">Apples</button>
+    </div>
+    <p class="key"><span class="k-gap">Retailer’s margin</span><span class="k-gross">Wholesale price</span></p>
+    <div class="chart"><svg role="img" aria-label="Wholesale and retail prices at the Sidi Bouzid market, May 2020 to October 2022. The gap between them is the retailer’s margin."></svg></div>
+    <p class="read"></p>
+  </section>
+
+  <section class="work" id="projects" aria-label="Projects">
+    <article class="project">
+      <div>
+        <h2>Why do food prices change in Tunisia?</h2>
+        <p>A PostgreSQL data warehouse that brings together market prices, weather, the religious calendar and the national price index.</p>
+        <ul><li>A typical basket cost 24% more in 2022 than in 2020, from May to October.</li><li>Ramadan raises prices only slightly: about 1% for food overall, 3% for fruit.</li><li>The pipeline fixes typing errors, logs every correction and adds only new rows.</li></ul>
+        <p class="tools">PostgreSQL, Python, pandas, pygramETL, Power BI, Docker</p>
+        <p><a href="https://github.com/karimgh2023/dwh-couffin">See the data warehouse on GitHub</a></p>
+      </div>
+      <figure><img src="../assets/couffin-powerbi.webp" width="1456" height="815" alt="Power BI report: basket cost, wholesale and retail prices, margin by product." loading="lazy"><figcaption>Interactive Power BI report (in French), with filters by year, category and product.</figcaption></figure>
+    </article>
+    <article class="project">
+      <div>
+        <h2>Estimating a car’s CO2 before it is tested</h2>
+        <p>A machine learning model trained on about 11,400 cars. It predicts emissions from the engine, vehicle class, transmission and fuel.</p>
+        <ul><li>Average error of 11 g/km on 2026 models it had never seen.</li><li>A naive estimate is off by 54 g/km on the same cars.</li><li>The Random Forest halves the error of the linear model.</li></ul>
+        <p class="tools">Python, scikit-learn, Streamlit</p>
+        <p><a href="https://github.com/karimgh2023/co2-emissions-prediction">See the model on GitHub</a></p>
+      </div>
+      <figure class="square"><img src="../assets/co2-prediction.webp" width="720" height="720" alt="Scatter plot of predicted against actual CO2 for 2026 cars." loading="lazy"><figcaption>Each point is a 2026 car. The closer to the diagonal, the better the prediction.</figcaption></figure>
+    </article>
+    <article class="project">
+      <div>
+        <h2>Measuring the CO2 of employee transport</h2>
+        <p>During my 2026 internship at GILE, I built a dashboard that calculates these emissions and compares them by route, agency and shift.</p>
+        <p class="tools">Spring Boot, Angular, SQL Server, Docker</p>
+        <p><a href="https://github.com/karimgh2023/CO2-dashboard-backend---Spring-Boot">API code</a><br><a href="https://github.com/karimgh2023/O2-Emissions-Analytics-Dashboard-Front">Interface code</a></p>
+      </div>
+      <div class="formula"><span>CO2 = distance</span><span>× shift coefficient</span><span>× buses × emission factor</span><small>The coefficient accounts for traffic: a night trip counts as 1, an evening trip as 1.125. Managers can edit these values.</small></div>
+    </article>
+  </section>
+
+  <section class="rest" id="background">
+    <div>
+      <h2>Background</h2>
+      <dl><dt>Engineering degree, expected 2028</dt><dd>École Polytechnique de Sousse, 4th year, Data Science and AI.</dd><dt>Internship at GILE, 2026</dt><dd>Dashboard of CO2 emissions from employee transport.</dd><dt>Final-year internship at LEONI</dt><dd>Technical validation reports application.</dd><dt>PMI Project Management Ready, 2026</dt><dd>Project management certification.</dd><dt>Languages</dt><dd>French C1, English B2.</dd></dl>
+    </div>
+    <div>
+      <h2>Other projects</h2>
+      <dl><dt><a href="https://github.com/karimgh2023/PFE_Project_Backend-master">Validation reports API, LEONI</a></dt><dd>Final-year internship. Technical reports on industrial equipment, with roles and secure login. Spring Boot, MySQL.</dd><dt><a href="https://github.com/karimgh2023/Key-Value-Database-Engine">Key-value database</a></dt><dd>Written from scratch in C: hash table, automatic resizing, saved to disk.</dd><dt><a href="https://github.com/karimgh2023/job-portal">PolyJob</a></dt><dd>Job portal. Symfony 7, Twig, Bootstrap.</dd><dt><a href="https://github.com/karimgh2023/MiniMarket">MiniMarket</a></dt><dd>Classified ads site with search, filters and automated tests. Django.</dd></dl>
+    </div>
+  </section>
+</main>
+<footer class="contact" id="contact">
+  <h2>Have a data or AI internship for summer 2027? Write to me.</h2>
+  <p><a href="mailto:karimghammam9@gmail.com">karimghammam9@gmail.com</a> <a href="https://www.linkedin.com/in/ghammam-med-karim/">LinkedIn</a> <a href="https://github.com/karimgh2023">GitHub</a></p>
+</footer>
+<script type="application/json" id="chart-text">{"hint": "Average monthly prices, May 2020 to October 2022. Hover over or touch the chart to read them.", "reading": "{month}: {r} TND per kilo retail, {w} TND wholesale.", "claim": {"onion": "Of every dinar spent on onions, 440 millimes stay with the retailer.", "potato": "Of every dinar spent on potatoes, 310 millimes stay with the retailer.", "chili": "Of every dinar spent on hot peppers, 330 millimes stay with the retailer.", "apple": "Of every dinar spent on apples, 300 millimes stay with the retailer."}}</script>
+<script src="../assets/chart.js"></script>
+</body>
+</html>
